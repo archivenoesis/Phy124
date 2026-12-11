@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PHY 081 Probability Workbook · Riley &amp; Hobson Ch. 16</title>
+    <meta name="description" content="Interactive study guide, worked examples, topic quizzes, mock exam, and quick reference sheet for PHY 081 Probability based on Riley &amp; Hobson Chapter 16." />
+    <meta property="og:title" content="PHY 081 Probability Workbook" />
+    <meta property="og:description" content="Interactive study guide, worked examples, topic quizzes, mock exam, and quick reference sheet for PHY 081 Probability based on Riley &amp; Hobson Chapter 16." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('phy081_prob_theme');
+          var isDark = saved ? saved === 'dark' : true;
+          document.documentElement.classList.toggle('dark', isDark);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F8FAFC] text-[#0F172A] dark:bg-[#14171C] dark:text-[#EEF2F7] antialiased selection:bg-sky-500/20 selection:text-sky-600 dark:selection:text-sky-300">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

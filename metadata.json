@@ -1,0 +1,6 @@
+{
+  "name": "PHY 081 Probability Workbook",
+  "description": "Interactive study guide, worked examples, topic quizzes, mock exam, and quick reference sheet for PHY 081 Probability (Riley & Hobson Chapter 16).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
