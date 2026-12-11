@@ -70,7 +70,7 @@ export const OverviewView: React.FC<OverviewViewProps> = ({
 
             <div className="max-w-2xl">
               <p className="text-xs font-semibold tracking-wide text-sky-600 dark:text-sky-400">
-                PHY 081 · RILEY &amp; HOBSON CHAPTER 16 · DIGITAL WORKBOOK
+                PHY 121 · RILEY &amp; HOBSON CHAPTER 16 · DIGITAL WORKBOOK
               </p>
               <h1 className="text-balance mt-1.5 font-display text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl dark:text-white">
                 Probability &amp; Statistical Distributions

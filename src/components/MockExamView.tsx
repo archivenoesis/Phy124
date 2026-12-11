@@ -107,7 +107,7 @@ export const MockExamView: React.FC<MockExamViewProps> = ({ attempts, onSaveAtte
             Timed Probability Mock Exam
           </h1>
           <p className="mt-2 max-w-2xl text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-            Simulate PHY 081 exam conditions across all 12 sections of Riley &amp; Hobson Chapter 16. Choose your exam length below to generate a randomized test paper.
+            Simulate PHY 121 exam conditions across all 12 sections of Riley &amp; Hobson Chapter 16. Choose your exam length below to generate a randomized test paper.
           </p>
 
           <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-3">

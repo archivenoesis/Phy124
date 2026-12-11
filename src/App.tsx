@@ -160,7 +160,7 @@ export default function App() {
             onClick={() => setActiveTab('overview')}
             className="whitespace-nowrap shrink-0 font-display text-base font-bold tracking-tight text-slate-900 dark:text-white"
           >
-            PHY 081 Probability
+            PHY 124 Probability
           </button>
 
           {/* Zone 2: Single-line Navigation Links */}
@@ -291,7 +291,7 @@ export default function App() {
       <footer className="border-t border-slate-200 bg-white dark:border-[#242933] dark:bg-[#171A20]">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
           <p className="font-mono text-xs text-slate-500 dark:text-slate-400">
-            PHY 081 Study Helper · Chapter 16 Probability
+            PHY 124 Study Helper · Chapter 16 Probability
           </p>
           <button
             type="button"
