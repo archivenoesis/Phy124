@@ -650,12 +650,13 @@ export function splitLadderLine(line: string): MathLineSegments {
   let annotation: string | undefined;
 
   // Extract trailing prose note in square brackets if it contains multi-word English explanation
-  const bracketNote = working.match(/\s+\[([A-Za-z][^\]]{6,})\]\s*$/);
+  const bracketNote = working.match(/\s+\[([0-9A-Za-z][^\]]{5,})\]\s*$/);
   if (
     bracketNote &&
-    /\s/.test(bracketNote[1]) &&
-    !bracketNote[1].includes('x/L') &&
-    !bracketNote[1].includes('y/L')
+    (/\s/.test(bracketNote[1]) &&
+      /[a-z]{3,}/.test(bracketNote[1]) &&
+      !bracketNote[1].includes('x/L') &&
+      !bracketNote[1].includes('y/L'))
   ) {
     annotation = bracketNote[1];
     working = working.slice(0, bracketNote.index).trim();

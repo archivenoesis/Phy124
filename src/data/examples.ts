@@ -109,6 +109,7 @@ export const WORKED_EXAMPLES: WorkedExample[] = [
     sourceRef: 'Riley & Hobson §16.1 (Set Algebra Proofs)',
     title: 'Algebraic Set Identities & Event Equation for X',
     difficulty: 'Core',
+    animationType: 'set-algebra',
     defaultParams: { variant: 3 },
     randomizeParams: () => ({ variant: randChoice([1, 2, 3]) }),
     buildInstance: ({ variant }) =>
@@ -747,6 +748,7 @@ export const WORKED_EXAMPLES: WorkedExample[] = [
     sourceRef: 'Riley & Hobson §16.3.2 (Quantum Particle Statistics)',
     title: 'Quantum Energy Level Microstates: MB, BE, and FD Statistics',
     difficulty: 'Intermediate',
+    animationType: 'quantum-states',
     defaultParams: { nParticles: 3, gStates: 5 },
     randomizeParams: () => ({
       nParticles: randChoice([2, 3, 4]),
@@ -886,6 +888,7 @@ export const WORKED_EXAMPLES: WorkedExample[] = [
     sourceRef: 'Riley & Hobson §16.4.2 (Continuous Exponential PDF)',
     title: 'Continuous Exponential PDF: Normalization & Interval Probability',
     difficulty: 'Core',
+    animationType: 'exp-area',
     defaultParams: { k: 1, a: 1, b: 2 },
     randomizeParams: () => {
       const k = randChoice([1, 2, 3, 4]);
@@ -931,6 +934,7 @@ export const WORKED_EXAMPLES: WorkedExample[] = [
     sourceRef: 'Riley & Hobson §16.4.3 (Independent Continuous RVs)',
     title: 'Independent Exponential RVs: Joint Probability Calculation',
     difficulty: 'Core',
+    animationType: 'exp-area',
     defaultParams: { a: 1, b: 2, xLo: 1, xHi: 2, yLo: 0, yHi: 1 },
     randomizeParams: () => ({
       a: randChoice([1, 2]),
@@ -981,6 +985,7 @@ export const WORKED_EXAMPLES: WorkedExample[] = [
     sourceRef: 'Riley & Hobson §16.5.1–16.5.3 (Hydrogen 1s Orbital)',
     title: 'Hydrogen 1s Electron Radial PDF: Normalization, Mean, Mode & Direct Variance',
     difficulty: 'Exam Challenge',
+    animationType: 'radial-1s',
     defaultParams: { Z: 1 },
     randomizeParams: () => ({ Z: randChoice([1, 2, 3]) }),
     buildInstance: ({ Z }) => {
@@ -1092,6 +1097,7 @@ export const WORKED_EXAMPLES: WorkedExample[] = [
     sourceRef: 'Riley & Hobson §16.6.2 (Convolution & Product PDFs)',
     title: 'PDFs of Sums Z = X + Y and Products W = XY via Infinitesimal Strips',
     difficulty: 'Exam Challenge',
+    animationType: 'strip-calculus',
     defaultParams: { a: 1, z: 1.5 },
     randomizeParams: () => ({
       a: randChoice([1, 2, 3]),
@@ -1145,6 +1151,7 @@ export const WORKED_EXAMPLES: WorkedExample[] = [
     sourceRef: 'Riley & Hobson §16.7.1 (Geometric Waiting PGF)',
     title: 'PGF Derivation of Mean & Variance for Trials to First Success',
     difficulty: 'Intermediate',
+    animationType: 'gen-func',
     defaultParams: { pPct: 25 },
     randomizeParams: () => ({ pPct: randChoice([20, 25, 40, 50]) }),
     buildInstance: ({ pPct }) => {
@@ -1197,6 +1204,7 @@ export const WORKED_EXAMPLES: WorkedExample[] = [
     sourceRef: 'Riley & Hobson §16.7.1 (Clutch of Eggs Compound PGF)',
     title: 'Compound PGF: Random-Size Poisson Clutch of Hatching Eggs',
     difficulty: 'Exam Challenge',
+    animationType: 'gen-func',
     defaultParams: { lam: 6, pPct: 75 },
     randomizeParams: () => ({
       lam: randChoice([4, 6, 8, 10]),
@@ -1251,6 +1259,7 @@ export const WORKED_EXAMPLES: WorkedExample[] = [
     sourceRef: 'Riley & Hobson §16.7.2 (Gaussian MGF Moments)',
     title: 'Gaussian MGF Differentiation: Proving E[X] = μ and V[X] = σ²',
     difficulty: 'Core',
+    animationType: 'gen-func',
     defaultParams: { mu: 5, sigma: 3 },
     randomizeParams: () => ({
       mu: randChoice([2, 5, 10]),
@@ -1335,6 +1344,7 @@ export const WORKED_EXAMPLES: WorkedExample[] = [
     sourceRef: 'Riley & Hobson §16.8.2 (Village Fete Multinomial)',
     title: 'Multinomial Drum Draw: 6 Tickets of 3 Equal Colors',
     difficulty: 'Intermediate',
+    animationType: 'multinomial-draw',
     defaultParams: { prizeBig: 100, prizeSmall: 40 },
     randomizeParams: () => ({
       prizeBig: randChoice([80, 100, 120]),
@@ -1386,6 +1396,7 @@ export const WORKED_EXAMPLES: WorkedExample[] = [
     sourceRef: 'Riley & Hobson §16.8.4 (UK National Lottery)',
     title: 'Hypergeometric Sampling: Matching 0–6 Winning Lottery Numbers',
     difficulty: 'Intermediate',
+    animationType: 'lottery-match',
     defaultParams: { N: 49, draw: 6, match: 3 },
     randomizeParams: () => ({
       N: randChoice([45, 49]),
@@ -1485,6 +1496,7 @@ export const WORKED_EXAMPLES: WorkedExample[] = [
     sourceRef: 'Riley & Hobson §16.8.5 (Binomial → Poisson Bulbs)',
     title: 'Poisson Approximation to Binomial: Defective Light Bulbs',
     difficulty: 'Core',
+    animationType: 'poisson-timeline',
     defaultParams: { n: 200, pPct: 0.5 },
     randomizeParams: () => ({
       n: randChoice([100, 200, 300, 400]),
@@ -1580,6 +1592,7 @@ export const WORKED_EXAMPLES: WorkedExample[] = [
     sourceRef: 'Riley & Hobson §16.9.2 (Table 16.3 Sigma Limits)',
     title: 'One-, Two-, and Three-Sigma Gaussian Probability Limits',
     difficulty: 'Core',
+    animationType: 'gaussian-board',
     defaultParams: { nSigma: 1 },
     randomizeParams: () => ({ nSigma: randChoice([1, 2, 3]) }),
     buildInstance: ({ nSigma }) => {
@@ -1795,6 +1808,7 @@ export const WORKED_EXAMPLES: WorkedExample[] = [
     sourceRef: 'Riley & Hobson §16.9.2 (Poisson → Gaussian Author)',
     title: 'Gaussian Approximation to Poisson: Daily E-mail Messages',
     difficulty: 'Core',
+    animationType: 'gaussian-board',
     defaultParams: { perHour: 1, cutoff: 24 },
     randomizeParams: () => {
       const perHour = randChoice([1, 1.5, 2]);
@@ -1942,6 +1956,7 @@ export const WORKED_EXAMPLES: WorkedExample[] = [
     sourceRef: 'Riley & Hobson §16.12 (Problem 16.31 Joint PDF)',
     title: 'Joint PDF f(x,y) = A(x² + y²) on [0, a]²: Negative Correlation',
     difficulty: 'Exam Challenge',
+    animationType: 'joint-heatmap',
     defaultParams: { a: 1 },
     randomizeParams: () => ({ a: randChoice([1, 2, 3]) }),
     buildInstance: ({ a }) => {

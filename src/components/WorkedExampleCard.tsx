@@ -107,7 +107,11 @@ export const WorkedExampleCard: React.FC<WorkedExampleCardProps> = ({
 
         {/* Animation for Textbook Example */}
         {example.animationType && (
-          <ExampleAnimation type={example.animationType} params={example.defaultParams} />
+          <ExampleAnimation
+            type={example.animationType}
+            params={example.defaultParams}
+            exampleId={example.id}
+          />
         )}
 
         {/* Textbook Ladder Solution Toggle + Ladder Steps */}
@@ -202,7 +206,11 @@ export const WorkedExampleCard: React.FC<WorkedExampleCardProps> = ({
           </p>
 
           {example.animationType && (
-            <ExampleAnimation type={example.animationType} params={randomParams} />
+            <ExampleAnimation
+              type={example.animationType}
+              params={randomParams}
+              exampleId={example.id}
+            />
           )}
 
           {randomInstance.expectedNumeric !== undefined && (

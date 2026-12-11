@@ -29,7 +29,16 @@ export type ExampleAnimationType =
   | 'lighthouse-beam'
   | 'buffon-needle'
   | 'poisson-timeline'
-  | 'gaussian-board';
+  | 'gaussian-board'
+  | 'set-algebra'
+  | 'quantum-states'
+  | 'exp-area'
+  | 'radial-1s'
+  | 'strip-calculus'
+  | 'gen-func'
+  | 'multinomial-draw'
+  | 'lottery-match'
+  | 'joint-heatmap';
 
 export interface KeyFormula {
   label: string;
